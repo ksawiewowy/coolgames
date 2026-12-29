@@ -12,7 +12,13 @@ Darmowa wersja testowa gry samochodowej. Launcher pobiera około 336 MB przy pie
 
 **Dołączasz bez kodu i bez Tailscale.** Gra sama pobiera adres serwera. Możecie grać z różnych sieci, gdy laptop gospodarza jest włączony, ma internet i działa na nim serwer z tunelem playit. Do publicznej Zatoki mogą dołączyć także osoby spoza Twojej grupy.
 
-Zatoka ma 6 miejsc. Inni gracze widzą model i pozycję Twojego auta, ruch, światła i przydzielony pseudonim. Samochody graczy mogą przez siebie przejechać, ruch uliczny jest lokalny. Oddzielny tryb wyścigów dla dwóch osób pod klawiszem B korzysta z sieci LAN lub Tailscale.
+Zatoka ma 6 miejsc. Inni gracze widzą model i pozycję Twojego auta, ruch, światła i przydzielony pseudonim. Od wersji 10 auta graczy mogą się zderzać i ulegać uszkodzeniom. Po wspólnym starcie najpierw odjedźcie od siebie na kilka metrów. Ruch NPC jest lokalny. Oddzielny tryb wyścigów dla dwóch osób pod klawiszem B korzysta z sieci LAN lub Tailscale.
+
+## Tankowanie i naprawa w Zatoce
+
+- **K** wyznacza kierunek do najbliższej z 50 stacji. Zatrzymaj się przy dystrybutorze. Gdy zabraknie paliwa, **P** holuje auto na stację.
+- **L** wskazuje najbliższy z 50 warsztatów. Zaczekaj na otwarcie bramy, wjedź do środka i zatrzymaj auto. Po naprawie wycofaj.
+- **R** przywraca samochód na drogę z dotychczasowymi uszkodzeniami.
 
 ## Pobieranie
 
