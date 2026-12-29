@@ -10,7 +10,7 @@ Darmowa wersja testowa gry samochodowej. Launcher pobiera około 336 MB przy pie
 
 ## Zatoka online
 
-**Serwer internetowy w przygotowaniu.** Obecnie dostępna jest jazda solo. Po włączeniu serwera gra automatycznie rozpozna jego adres.
+**Dołączasz bez kodu i bez Tailscale.** Gra sama pobiera adres serwera. Możecie grać z różnych sieci, gdy laptop gospodarza jest włączony, ma internet i działa na nim serwer z tunelem playit. Do publicznej Zatoki mogą dołączyć także osoby spoza Twojej grupy.
 
 Zatoka ma 6 miejsc. Inni gracze widzą model i pozycję Twojego auta, ruch, światła i przydzielony pseudonim. Samochody graczy mogą przez siebie przejechać, ruch uliczny jest lokalny. Oddzielny tryb wyścigów dla dwóch osób pod klawiszem B korzysta z sieci LAN lub Tailscale.
 
