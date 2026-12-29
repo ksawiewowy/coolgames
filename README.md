@@ -1,6 +1,6 @@
 # coolgames • Przełęcz
 
-**[Pobierz coolgames.exe na Windows 64-bit](https://github.com/ksawiewowy/coolgames/releases/latest/download/coolgames.exe)**
+**[Pobierz coolgames-online.exe na Windows 64-bit](https://github.com/ksawiewowy/coolgames/releases/latest/download/coolgames-online.exe)**
 
 Darmowa wersja testowa gry samochodowej. Launcher pobiera około 336 MB przy pierwszej instalacji. Do instalacji i aktualizacji nie potrzebujesz konta GitHub, Tailscale, programu playit ani edytora Unreal Engine.
 
@@ -16,4 +16,4 @@ Zatoka ma 6 miejsc. Inni gracze widzą model i pozycję Twojego auta, ruch, świ
 
 ## Pobieranie
 
-W sekcji Releases pobierz tylko **coolgames.exe**. Launcher sam odczytuje podpisaną listę i pobiera potrzebne fragmenty. Plik launchera nie ma certyfikatu Authenticode. Pobieraj go wyłącznie z zaufanego źródła. Gdy brakuje bibliotek Microsoft Visual C++, w zainstalowanej grze znajdziesz instalator w folderze Engine/Extras/Redist/en-us.
+W sekcji Releases pobierz tylko **coolgames-online.exe**. Launcher sam odczytuje podpisaną listę i pobiera potrzebne fragmenty. Plik launchera nie ma certyfikatu Authenticode. Pobieraj go wyłącznie z zaufanego źródła. Gdy brakuje bibliotek Microsoft Visual C++, w zainstalowanej grze znajdziesz instalator w folderze Engine/Extras/Redist/en-us.
